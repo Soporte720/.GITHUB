@@ -1,5 +1,3 @@
-# .GITHUB
-Perfil de la organización Sistemas 720
 # Sistemas 720
 
 **Software para PyMEs, hecho en Querétaro, México.**
